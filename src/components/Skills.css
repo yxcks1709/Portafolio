@@ -1,0 +1,33 @@
+.skills-section {
+  background-color: var(--color-light-secondary);
+}
+
+body.dark-mode .skills-section {
+  background-color: var(--color-dark-secondary);
+}
+
+.skills-grid {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 15px;
+  margin-top: 30px;
+}
+
+.skill-item {
+  background-color: var(--color-light-accent);
+  color: white;
+  padding: 10px 20px;
+  border-radius: 20px;
+  font-weight: bold;
+  transition: transform 0.3s ease-in-out;
+}
+
+body.dark-mode .skill-item {
+  background-color: var(--color-dark-accent);
+  color: var(--color-dark-bg);
+}
+
+.skill-item:hover {
+  transform: translateY(-5px);
+}

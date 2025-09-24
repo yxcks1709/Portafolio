@@ -1,0 +1,11 @@
+.footer {
+  text-align: center;
+  padding: 30px 0;
+  background-color: var(--color-light-secondary);
+  border-top: 1px solid #ddd;
+}
+
+body.dark-mode .footer {
+  background-color: var(--color-dark-secondary);
+  border-top: 1px solid #444;
+}
