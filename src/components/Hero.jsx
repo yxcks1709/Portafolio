@@ -10,11 +10,12 @@ const Hero = ({ lang }) => {
     <section id="home" className="section hero">
       <div className="container hero-content">
         <img src={myPhoto} alt="ArielDev" className="hero-photo" />
-        <h1>{content.name}</h1>
+        <h1>{content.greeting} <span className="highlight-name">{content.name}</span></h1>
         <p className="intro-text">{content.intro}</p>
-        <a href="#contact" className="btn btn-primary">
-          {translations[lang].hero.available}
-        </a>
+        <div className="container button-content">
+          <a href="#projects" className="view-projects">Projects</a>
+          <a href="#resume" className="resume-button">Resume</a>
+        </div>
       </div>
     </section>
   );

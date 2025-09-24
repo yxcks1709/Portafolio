@@ -1,61 +1,67 @@
 .hero {
-  height: 100vh;
+  height: 500px;
   display: flex;
   flex-direction: column;
   justify-content: center;
   align-items: center;
+  margin: 150px;
 }
-
 .hero-content {
   display: flex;
   flex-direction: column;
   align-items: center;
   text-align: center;
 }
-
+.button-content{
+  display: flex;
+  gap: 20px;
+  margin-top: 30px;
+}
 .hero-photo {
-  width: 200px; /* Tamaño del círculo */
+  width: 200px;
   height: 200px;
-  border-radius: 50%; /* La clave para el círculo */
-  object-fit: cover; /* Para que la imagen no se distorsione */
+  border-radius: 50%;
+  object-fit: cover;
   box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2);
   transition: transform 0.3s ease-in-out;
 }
-
-.hero-photo:hover {
-  transform: scale(1.05);
-}
-
 .hero h1 {
-  font-size: 3.5rem;
+  font-size: 70px;
   margin: 20px 0 10px;
   font-weight: bold;
 }
-
 .intro-text {
-  font-size: 1.2rem;
+  font-size: 25px;
   max-width: 600px;
   margin: 0 auto 30px;
 }
-
-.btn {
-  padding: 12px 25px;
-  border-radius: 5px;
-  font-weight: bold;
-  transition: transform 0.2s ease-in-out, background-color 0.2s, color 0.2s;
+.highlight-name {
+  color: #732eb4;
 }
-
-.btn:hover {
-  transform: translateY(-3px);
-}
-
-.btn-primary {
-  background-color: var(--color-light-accent);
-  color: white;
+.resume-button,
+.view-projects {
+  padding: 15px 30px;
   border: none;
+  font-weight: bold;
+  cursor: pointer;
+  text-transform: uppercase;
+  transition: all 0.3s ease;
+  color: white;
+  text-decoration: none;
 }
-
-body.dark-mode .btn-primary {
-  background-color: var(--color-dark-accent);
-  color: var(--color-dark-bg);
+.resume-button {
+  background-color: #732eb4;
+  border-radius: 10px;
+}
+.resume-button:hover {
+  background-color: #391c53;
+  transform: scale(1.05);
+}
+.view-projects {
+  background-color: #28a745; 
+  border-radius: 10px;
+}
+.view-projects:hover {
+  background-color: #218838;
+  transform: scale(1.05);
 }

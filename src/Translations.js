@@ -1,17 +1,36 @@
 export const translations = {
   es: {
     hero: {
-      name: "¡Hola!, Soy Ariel Munoz",
-      intro: "Un desarrollador de software con pasión por crear soluciones eficientes y elegantes. Me especializo en el desarrollo web y la programación orientada a objetos. ¡Bienvenido a mi portafolio!",
+      greeting: "¡Hola!, soy",
+      name: "Ariel Munoz",
+      intro: "Desarollador FullStack",
       cvButton: "Currículum",
       projectsButton: "Proyectos",
       contact: "Contacto",
       available: "Disponible para trabajar",
     },
+    about: {
+      title: "Sobre mi!",
+      description: "Soy un estudiante de Software Covergence, Estoy expandiendo mis conocimientos tanto en el desarrollo del front-end como en el back-end. Y actualmente trabajando en mi portafolio y un detector de moho. Tambien estoy profundizando en React. Fuera de la programacion tengo pasion por los videojuegos y el gimansio."
+    },
     skills: {
       title: "Habilidades de Programación",
       subtitle: "Lenguajes y Tecnologías",
-      list: ["Python", "Java", "JavaScript", "HTML", "CSS", "Kotlin", "C++"],
+      list: [
+        {icon: "SiHtml5", color: "#E34F26" },
+        {icon: "SiCss3", color: "#1572B6" },
+        {icon: "DiJsBadge", color: "#F7DF1E" },
+        {icon: "FaJava", color: "#E04646" },
+        {icon: "SiCplusplus", color: "#00599C" },
+        {icon: "FaPython", color: "#3776AB" },
+        {icon: "SiArduino", color: "#00979D" },
+      ],
+      tools: [
+        {icon: "FaGitAlt", color: "#F05032" },
+        {icon: "SiNotion", color: "#000000" },
+        {icon: "SiOracle", color: "#F80000" },
+        {icon: "SiMysql", color: "#4479A1" },
+      ],
     },
     languages: {
       title: "Idiomas",
@@ -36,9 +55,6 @@ export const translations = {
     education: {
       title: "Educación",
     },
-    about: {
-      title: "Sobre mí",
-    },
     footer: {
       text: "Creado por ArielDev con ❤️",
     },
@@ -56,6 +72,12 @@ export const translations = {
       title: "Programming Skills",
       subtitle: "Languages and Technologies",
       list: ["Python", "Java", "JavaScript", "HTML", "CSS", "Kotlin", "C++"],
+      tools: [
+        {icon: "FaGitAlt", color: "#F05032" },
+        {icon: "SiNotion", color: "#000000" },
+        {icon: "SiOracle", color: "#F80000" },
+        {icon: "SiMysql", color: "#4479A1" },
+      ]
     },
     languages: {
       title: "Languages",
@@ -100,6 +122,12 @@ export const translations = {
       title: "프로그래밍 기술",
       subtitle: "언어 및 기술",
       list: ["Python", "Java", "JavaScript", "HTML", "CSS", "Kotlin", "C++"],
+      tools: [
+        {icon: "FaGitAlt", color: "#F05032" },
+        {icon: "SiNotion", color: "#000000" },
+        {icon: "SiOracle", color: "#F80000" },
+        {icon: "SiMysql", color: "#4479A1" },
+      ]
     },
     languages: {
       title: "언어",

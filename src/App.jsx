@@ -4,6 +4,7 @@ import Hero from './components/Hero';
 import Skills from './components/Skills';
 import Languages from './components/Languages';
 import Projects from './components/Projects';
+import About from './components/About';
 import SocialLinks from './components/SocialLinks';
 import Footer from './components/Footer';
 import './App.css';
@@ -44,10 +45,11 @@ const App = () => {
       <Header lang={lang} setLang={setLang} isDarkMode={isDarkMode} setIsDarkMode={setIsDarkMode} />
       <main>
         <Hero lang={lang} />
-        <SocialLinks /> {/* <--- Nuevo componente */}
+        <About lang={lang} />
         <Skills lang={lang} />
         <Languages lang={lang} />
         <Projects lang={lang} />
+        <SocialLinks />
       </main>
       <Footer lang={lang} />
     </div>

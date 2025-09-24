@@ -1,0 +1,113 @@
+
+.about-section {
+  background-color: var(--color-bg);
+  padding: 80px 0;
+  min-height: 400px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.about-content {
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 0 20px;
+  text-align: center;
+  color: var(--color-text);
+}
+
+.about-title {
+  font-size: 50px;
+  font-weight: 700;
+  margin-bottom: 30px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 15px;
+  color: var(--color-text);
+}
+
+.about-icon {
+  font-size: 3rem;
+  color: var(--color-accent-purple);
+}
+
+.about-description {
+  font-size: 20px;
+  font-weight: 300;
+  line-height: 1.8;
+  margin-bottom: 40px;
+  max-width: 700px;
+  margin-left: auto;
+  margin-right: auto;
+  color: var(--color-text);
+}
+
+/* Estilos para el grupo de botones (similar al Hero) */
+.about-section .button-group {
+  display: flex;
+  gap: 20px; /* Espacio entre los botones */
+  justify-content: center;
+}
+
+/* Estilos de los botones reutilizables */
+.btn {
+  padding: 15px 30px;
+  border-radius: 8px;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease-in-out;
+  text-decoration: none;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.btn-primary {
+  background-color: #007bff; /* Azul brillante como en tu imagen */
+  color: white;
+  border: 2px solid #007bff;
+}
+
+.btn-primary:hover {
+  background-color: #0056b3;
+  border-color: #0056b3;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 10px rgba(0, 123, 255, 0.2);
+}
+
+.btn-secondary {
+  background-color: transparent;
+  color: var(--color-text); /* Blanco/gris claro del texto */
+  border: 2px solid var(--color-text); /* Borde blanco/gris claro */
+}
+
+.btn-secondary:hover {
+  background-color: rgba(255, 255, 255, 0.1);
+  transform: translateY(-2px);
+  box-shadow: 0 4px 10px rgba(255, 255, 255, 0.1);
+}
+
+/* Media Queries para responsividad */
+@media (max-width: 768px) {
+  .about-title {
+    font-size: 2rem;
+    flex-direction: column; /* Ícono arriba del texto en móvil */
+    gap: 5px;
+  }
+  .about-icon {
+    font-size: 2.5rem;
+  }
+  .about-description {
+    font-size: 1rem;
+  }
+  .about-section .button-group {
+    flex-direction: column; /* Botones apilados en móvil */
+    gap: 15px;
+  }
+  .btn {
+    width: 80%; /* Ancho completo en móvil */
+    margin: 0 auto; /* Centrar botones */
+  }
+}
